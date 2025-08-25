@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+         .h2 {
+           color: #2277db; 
+           margin-left: 20px;
+        }
+      .register-container {
+  background: #fff;
+  border-radius: 7px;
+  max-width: 750px;
+  margin: 40px auto 0 auto;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+  padding: 14px 36px 36px 36px;
+}
+.register-header {
+  background: #2277db;
+  color: #fff;
+  padding: 21px 18px;
+  border-radius: 6px 6px 0 0;
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+.register-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+.register-steps {
+  display: flex;
+  gap: 34px;
+  margin: 24px 0 26px 0;
+}
+.register-step {
+  color: #aaa;
+  font-weight: 600;
+  font-size: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid transparent;
+  flex: 1;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.register-step span {
+  display: inline-block;
+  width: 27px;
+  height: 27px;
+  background: #dce8f8;
+  color: #2277db;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 27px;
+  margin-right: 6px;
+}
+.register-step.active {
+  color: #2277db;
+  border-bottom: 2.5px solid #2277db;
+}
+.register-form {
+  margin-top: 0;
+}
+.register-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 14px;
+}
+.register-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+.register-field.full-width {
+  flex: 100%;
+}
+label {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #191d25;
+}
+.req {
+  color: #d83c38;
+  font-size: 14px;
+  margin-left: 2px;
+}
+input, select, textarea {
+  border: 1px solid #c0c7d2;
+  border-radius: 4px;
+  padding: 8px 11px;
+  font-size: 15px;
+  margin-bottom: 3px;
+  outline: none;
+  background: #fafbfc;
+  transition: border 0.16s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #2277db;
+}
+.field-note {
+  color: #777;
+  font-size: 12px;
+  margin-top: 1px;
+}
+.register-actions {
+  margin-top: 18px;
+  text-align: right;
+}
+.register-next-btn {
+  background: #2277db;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 26px;
+  cursor: pointer;
+  transition: background 0.16s;
+}
+.register-next-btn:hover {
+  background: #155aab;
+}
+@media (max-width:700px){
+  .register-container{padding:8px 4vw;}
+  .register-steps{gap:9vw;}
+  .register-row{flex-direction:column;gap:2px;}
+  .register-actions{text-align:center;}
+}
+  
+    </style>
+</head>
+<body>
+      <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="#">English ▼</a>
+    <a href="#">Accessibility</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+     🏛️ Gov Schemes Portal <br>
+      <span>Ministry of Citizen Welfare</span>
+    </div>
+
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+
+    <div class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="schemes.html">Schemes</a>
+      <a href="form.html">Register Application</a>
+    </div>
+
+    <div class="header-right">
+      🔍 🔔 👤
+      <button class="register-btn">Register</button>
+    </div>
+  </div>
+
+ <h2 class="h2">Regestration Form</h2>
+<div class="register-container">
+  <div class="register-header">
+    <span class="register-title">Create an account to apply for government schemes and subsidies</span>
+  </div>
+  <div class="register-steps">
+    <div class="register-step active"><span>1</span> Personal Details</div>
+    <div class="register-step"><span>2</span> Identity Verification</div>
+    <div class="register-step"><span>3</span> Confirmation</div>
+  </div>
+  <form class="register-form">
+    <div class="register-row">
+      <div class="register-field">
+        <label>Full Name<span class="req">*</span></label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+      <div class="register-field">
+        <label>Date of Birth<span class="req">*</span></label>
+        <input type="text" placeholder="mm/dd/yyyy" required>
+      </div>
+    </div>
+    <div class="register-row">
+      <div class="register-field">
+        <label>Gender<span class="req">*</span></label>
+        <select required>
+          <option value="" selected disabled>Select your gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="register-field">
+        <label>Mobile Number<span class="req">*</span></label>
+        <input type="tel" placeholder="Enter 10-digit mobile number" required>
+        <span class="field-note">We will send an OTP to verify this number</span>
+      </div>
+    </div>
+    <div class="register-row">
+      <div class="register-field">
+        <label>Email Address<span class="req">*</span></label>
+        <input type="email" placeholder="Enter your email address" required>
+      </div>
+      <div class="register-field">
+        <label>Category<span class="req">*</span></label>
+        <select required>
+          <option value="" selected disabled>Select your category</option>
+          <option>General</option>
+          <option>SC</option>
+          <option>ST</option>
+          <option>OBC</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="register-field full-width">
+      <label>Address<span class="req">*</span></label>
+      <textarea placeholder="Enter your complete address" rows="2" required></textarea>
+    </div>
+    <div class="register-row">
+      <div class="register-field">
+        <label>State<span class="req">*</span></label>
+        <select required>
+          <option value="" selected disabled>Select your state</option>
+          <option>Andhra Pradesh</option>
+          <option>Bihar</option>
+          <option>Delhi</option>
+          <option>Gujarat</option>
+          <option>Maharashtra</option>
+          <!-- Add all states as needed -->
+        </select>
+      </div>
+      <div class="register-field">
+        <label>PIN Code<span class="req">*</span></label>
+        <input type="text" placeholder="Enter 6-digit PIN code" required>
+      </div>
+    </div>
+    <div class="register-actions">
+      <button type="submit" class="register-next-btn">Next: Identity Verification &gt;</button>
+    </div>
+  </form>
+</div>
+
+    <!--footer-->
+<footer class="portal-footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        <span style="font-size:18px;">🏛</span> Gov Schemes Portal
+      </strong>
+      <div class="footer-desc">
+        Your one-stop platform for government welfare schemes and subsidies.
+      </div>
+      <div class="footer-social">
+        <img src="images/app.PNG" height="70px" width="150px">
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Quick Links
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Home</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">All Schemes</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Eligibility Checker</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Status</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">News &amp; Updates</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Resources
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Help &amp; FAQs</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Document Guidelines</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Process</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Terms &amp; Conditions</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='contact.html'" style="cursor:pointer;">
+        Contact Us
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">📍 123 Government Avenue, Capital City</li>
+        <li onclick="window.location.href='tel:18001234567'" style="cursor:pointer;">📞 1800-123-4567</li>
+        <li onclick="window.location.href='mailto:help@govschemes.gov'" style="cursor:pointer;">✉️ help@govschemes.gov</li>
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">⏰ Mon-Fri: 9:00 AM - 5:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    © 2025 Government Schemes Portal. All rights reserved.<br><br>
+    This is an official government website. All information provided is subject to verification.
+  </div>
+
+  <div class="footer-bottom">
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Accessibility</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Terms of Use</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Cookie Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Sitemap</span>
+  </div>
+</footer>
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>

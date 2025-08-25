@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>National Education Scholarship Program</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fafcff;
+      margin: 0;
+      color: #222;
+    }
+    .page-wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 42px 0 0 0;
+    }
+    .program-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 6px;
+      margin-left: 18px;
+    }
+    .program-title {
+      color: #2777e6;
+      font-size: 1.23em;
+      font-weight: 500;
+      letter-spacing: .01em;
+      margin: 0;
+    }
+    .status-badge {
+      display: inline-block;
+      background: #d1ffdc;
+      color: #188048;
+      font-size: 0.93em;
+      border-radius: 13px;
+      padding: 2.5px 13px;
+      font-weight: 500;
+      margin-left: 400px;
+    }
+    .carousel-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 10px;
+      margin-bottom: 18px;
+    }
+    
+    
+    .section-title {
+      font-weight: 600;
+      font-size: 1em;
+      margin-left: 18px;
+      margin-bottom: 20px;
+      margin-top: 10px;
+    }
+    .section-content {
+      margin-left: 17px;
+      margin-right: 17px;
+      font-size: 1.05em;
+      line-height: 1.7;
+      max-width: 840px;
+      margin-bottom: 38px;
+      text-align: justify;
+    }
+    .pera-section {
+      background: #e6e6e6;
+      margin: 16px auto;
+      border: 1.5px solid #bbb;
+      border-radius: 3px;
+      max-width: 2000px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+      box-sizing: border-box;
+      margin-top: 600px;
+      margin-bottom: 0;
+    }
+    .pera-image-button {
+      position: relative;
+      min-width: 200px;
+      width: 200px;
+      height: 125px;
+      border-radius: 7px;
+      overflow: hidden;
+      box-shadow: 0 1.5px 7px #ccc;
+      background: #ddd;
+      margin-top: 2px;
+      margin-bottom: 2px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pera-image-button img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 7px;
+    }
+    .apply-btn {
+      position: absolute;
+      bottom: 12px;
+      left: 20px;
+      padding: 7px 20px;
+      background: #2777e6;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 1em;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 2px 4px #bbb;
+      transition: background 0.18s;
+    }
+    .apply-btn:hover {
+      background: #1747b0;
+    }
+    .pera-content {
+      flex: 1;
+      font-size: 1.03em;
+      color: #222;
+      margin-top: 2px;
+    }
+    .pera-title {
+      font-weight: 600;
+      font-size: 1.07em;
+      margin-bottom: 3px;
+    }
+    @media (max-width: 700px) {
+      .pera-section {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 6px;
+      }
+      .pera-image-button {
+        width: 95%;
+        max-width: 340px;
+        margin: 0 auto 12px auto;
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="#">English ▼</a>
+    <a href="#">Accessibility</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+     🏛️ Gov Schemes Portal <br>
+      <span>Ministry of Citizen Welfare</span>
+    </div>
+
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+
+    <div class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="schemes.html">Schemes</a>
+      <a href="form.html">Register Application</a>
+    </div>
+
+    <div class="header-right">
+      🔍 🔔 👤
+      <button class="register-btn">Register</button>
+    </div>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="program-header">
+      <div class="program-title">National Education Scholarship Program</div>
+      <span class="status-badge">Active</span>
+    </div>
+    <div class="carousel-section">
+      <div class="carousel-grid">
+        <img src="images/collage.PNG" alt="Classroom image" />
+      </div>
+      </div>
+    <div class="section-title">Government Schemes and Subsidies</div>
+    <div class="section-content">
+      I apologize for any confusion earlier. The Preeminent Education and Research Association (PERA) is a federation of private universities in Maharashtra, India. PERA offers a variety of scholarships to support students pursuing higher education in various disciplines. Here's a detailed overview of the key scholarships available under PERA:
+    </div>
+  </div>
+    <div class="pera-section">
+    <div class="pera-image-button">
+      <img src="images/Copy of Frame 289.png" alt="Scholarship students" />
+      <button class="apply-btn">Apply</button>
+    </div>
+    <div class="pera-content">
+      <div class="pera-title">PERA National Scholarship Program</div>
+      The Preeminent Education and Research Association (PERA) is a federation of self-financed universities and institutions in Maharashtra, India. It was established to promote quality higher education, innovation, and research across various academic disciplines. PERA supports students through a range of scholarship programs aimed at encouraging academic excellence and providing financial assistance to deserving candidates. These scholarships cover students from science, commerce, and arts backgrounds, helping them pursue their educational goals without financial barriers. Enquires Contact Now
+    </div>
+  </div>
+    <!--footer-->
+<footer class="portal-footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        <span style="font-size:18px;">🏛</span> Gov Schemes Portal
+      </strong>
+      <div class="footer-desc">
+        Your one-stop platform for government welfare schemes and subsidies.
+      </div>
+      <div class="footer-social">
+        <img src="images/app.PNG" height="70px" width="150px">
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Quick Links
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Home</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">All Schemes</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Eligibility Checker</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Status</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">News &amp; Updates</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Resources
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Help &amp; FAQs</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Document Guidelines</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Process</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Terms &amp; Conditions</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='contact.html'" style="cursor:pointer;">
+        Contact Us
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">📍 123 Government Avenue, Capital City</li>
+        <li onclick="window.location.href='tel:18001234567'" style="cursor:pointer;">📞 1800-123-4567</li>
+        <li onclick="window.location.href='mailto:help@govschemes.gov'" style="cursor:pointer;">✉️ help@govschemes.gov</li>
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">⏰ Mon-Fri: 9:00 AM - 5:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    © 2025 Government Schemes Portal. All rights reserved.<br><br>
+    This is an official government website. All information provided is subject to verification.
+  </div>
+
+  <div class="footer-bottom">
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Accessibility</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Terms of Use</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Cookie Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Sitemap</span>
+  </div>
+</footer>
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("show");
+     }
+
+    
+
+
+  </script>
+</body>
+</html>

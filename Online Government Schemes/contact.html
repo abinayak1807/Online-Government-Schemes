@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+   
+    .contact-container {
+      display: flex;
+      gap: 56px;
+      align-items: flex-start;
+      max-width: 1050px;
+      margin: 0 auto;
+    }
+    .contact-left {
+      width: 440px;
+    }
+    .contact-image {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .contact-info-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 8px #eee;
+      margin-top: 20px;
+      padding: 22px 26px;
+      font-size: 1.07em;
+      line-height: 1.7;
+    }
+    .contact-info-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 9px;
+    }
+    .contact-info-row:last-child {
+      margin-bottom: 0;
+    }
+    .contact-info-card b {
+      font-size: 1em;
+    }
+    .contact-info-card .info-label {
+      font-weight: bold;
+      font-size: 1em;
+      margin-bottom: 3px;
+    }
+    .contact-info-icon {
+      font-size: 1.22em;
+      width: 22px;
+      text-align: center;
+    }
+    .contact-details-address {
+      margin-bottom: 10px;
+    }
+    .contact-form {
+      flex: 1;
+      min-width: 350px;
+      margin-top: 9px;
+    }
+    .form-row {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+    .contact-form input[type="text"],
+    .contact-form input[type="email"],
+    .contact-form textarea {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #d1d7df;
+      border-radius: 7px;
+      font-size: 1em;
+      background: #fff;
+      margin-bottom: 0;
+    }
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 70px;
+      max-height: 200px;
+      width: 100%;
+      font-family: inherit;
+    }
+    .contact-form label {
+      font-size: 1.09em;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+    .subject-row {
+      margin-bottom: 16px;
+      margin-top: 2px;
+    }
+    .subject-row label {
+      font-weight: normal;
+    }
+    .contact-form input[type="checkbox"] {
+      accent-color: #2777e6;
+      width: 18px;
+      height: 18px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .submit-btn {
+      display: block;
+      margin: 25px auto 0;
+      background: #2777e6;
+      color: #fff;
+      font-size: 1.17em;
+      border: none;
+      border-radius: 7px;
+      padding: 11px 60px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .submit-btn:hover {
+      background: #155cb0;
+    }
+    @media (max-width: 900px) {
+      .contact-container {
+        flex-direction: column;
+        gap: 36px;
+      }
+      .contact-left, .contact-form {
+        width: 100%;
+        min-width: unset;
+      }
+    }
+    h2 {
+      color: #2777e6;
+      font-size: 1.45em;
+      margin-bottom: 26px;
+      margin-top: 0;
+      letter-spacing: 0.03em;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+      <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="#">English ▼</a>
+    <a href="#">Accessibility</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+     🏛️ Gov Schemes Portal <br>
+      <span>Ministry of Citizen Welfare</span>
+    </div>
+
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+
+    <div class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="schemes.html">Schemes</a>
+      <a href="form.html">Register Application</a>
+    </div>
+
+    <div class="header-right">
+      🔍 🔔 👤
+      <button class="register-btn">Register</button>
+    </div>
+  </div>
+  <h2>Contact us</h2>
+  <div class="contact-container">
+    <!-- Left: Image and Contact Info Card -->
+    <div class="contact-left">
+      <img src="images/Copy of Frame 52769.png" alt="Contact Center" class="contact-image" />
+      <div class="contact-info-card">
+        <div class="contact-info-row">
+          <span class="contact-info-icon">&#128222;</span>
+          <span>1800 123 4567</span>
+        </div>
+        <div class="contact-info-row">
+          <span class="contact-info-icon">&#9993;</span>
+          <span>help@govschemes.gov</span>
+        </div>
+        <div class="contact-info-row contact-details-address">
+          <span class="contact-info-icon">&#127968;</span>
+          <span>123 Government Avenue,<br>Capital City</span>
+        </div>
+        <div class="info-label">Contact Information</div>
+        <div class="contact-chat-tip">
+          Say something to start a live chat!
+        </div>
+      </div>
+    </div>
+    <!-- Right: Contact Form -->
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="First Name" name="first-name" autocomplete="given-name" required />
+        <input type="text" placeholder="Last Name" name="last-name" autocomplete="family-name" required />
+      </div>
+      <div class="form-row">
+        <input type="email" placeholder="Email" name="email" autocomplete="email" required />
+        <input type="text" placeholder="Number" name="number" autocomplete="tel" />
+      </div>
+      <div class="subject-row">
+        <label>Select Subject?</label><br>
+        <input type="checkbox" name="subject" id="general" checked />
+        <label for="general">General Inquiry</label>
+        <input type="checkbox" name="subject" id="call" />
+        <label for="call">Call Request</label>
+        <input type="checkbox" name="subject" id="complaint" />
+        <label for="complaint">Complaint</label>
+      </div>
+      <div class="form-row">
+        <textarea placeholder="Message" name="message"></textarea>
+      </div>
+      <button type="button" onclick="window.location.href='index.html'" class="submit-btn" >Submit</button>
+    </form>
+  </div>
+  <!--footer-->
+<footer class="portal-footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        <span style="font-size:18px;">🏛</span> Gov Schemes Portal
+      </strong>
+      <div class="footer-desc">
+        Your one-stop platform for government welfare schemes and subsidies.
+      </div>
+      <div class="footer-social">
+        <img src="images/app.PNG" height="70px" width="150px">
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Quick Links
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Home</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">All Schemes</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Eligibility Checker</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Status</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">News &amp; Updates</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='index.html'" style="cursor:pointer;">
+        Resources
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Help &amp; FAQs</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Document Guidelines</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Application Process</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Terms &amp; Conditions</li>
+        <li onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <strong onclick="window.location.href='contact.html'" style="cursor:pointer;">
+        Contact Us
+      </strong>
+      <ul class="footer-list">
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">📍 123 Government Avenue, Capital City</li>
+        <li onclick="window.location.href='tel:18001234567'" style="cursor:pointer;">📞 1800-123-4567</li>
+        <li onclick="window.location.href='mailto:help@govschemes.gov'" style="cursor:pointer;">✉️ help@govschemes.gov</li>
+        <li onclick="window.location.href='contact.html'" style="cursor:pointer;">⏰ Mon-Fri: 9:00 AM - 5:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    © 2025 Government Schemes Portal. All rights reserved.<br><br>
+    This is an official government website. All information provided is subject to verification.
+  </div>
+
+  <div class="footer-bottom">
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Accessibility</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Terms of Use</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Privacy Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Cookie Policy</span>
+    <span onclick="window.location.href='index.html'" style="cursor:pointer;">Sitemap</span>
+  </div>
+</footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
